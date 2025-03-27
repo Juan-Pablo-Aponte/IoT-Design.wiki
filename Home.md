@@ -1,7 +1,10 @@
 ### Integrantes
 
--Diego Diaz
+-Diego Norberto Diaz
+
 -Juan Pablo Patarrollo
--Daniel 
+
+-Daniel Santiago Ramirez
+
 -Juan Pablo Aponte
 

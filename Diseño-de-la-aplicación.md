@@ -1,0 +1,1 @@
+que es la aplicacion y diseño general y detallado

@@ -1,1 +1,7 @@
-Welcome to the IoT-Design wiki!
+### Integrantes
+
+-Diego Diaz
+-Juan Pablo Patarrollo
+-Daniel 
+-Juan Pablo Aponte
+

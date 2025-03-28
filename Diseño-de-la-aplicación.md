@@ -1,8 +1,9 @@
 1. Visión general del diseño
-Descripción del diseño:
+
+Descripción del diseño:<br>
 La red implementada permite la comunicación entre lectores RFID y un sistema central a través de MQTT, con el objetivo de gestionar un inventario de herramientas en diferentes estaciones de trabajo.
 
-Tipo de red elegido:
+Tipo de red elegido:<br>
 La red utiliza Ethernet para la conexión entre dispositivos, lo que garantiza estabilidad y baja latencia en la transmisión de datos.
 
 Protocolos de red utilizados:

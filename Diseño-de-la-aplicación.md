@@ -18,6 +18,9 @@ La red utiliza Ethernet para la conexión entre dispositivos, lo que garantiza e
 ## Topología de la red
 La red sigue un esquema en estrella, con un switch central que conecta todos los dispositivos.
 
+![image](https://github.com/user-attachments/assets/ede30bfb-e4da-4007-b6f7-6842afbc2bdc)
+**Figura 1**: red RFID para el inventario de herramientas
+
 ## Dispositivos utilizados
 1. Switch central (conectando todos los dispositivos).
 2. Servidor MQTT Broker (gestiona la comunicación entre dispositivos).

@@ -25,8 +25,16 @@ La red sigue un esquema en estrella, con un switch central que conecta todos los
 4. 4 Lectores RFID (ubicados en estaciones de trabajo y el área de inventario).
 
 ## Direcciones IP y asignación de red
-La asignación de direcciones IP no es visible en la imagen, pero se puede asumir que cada dispositivo tiene una dirección IP única dentro de la red local.
 
+| Elemento                    |  IPV4 Address          |
+|-----------------------------|------------------------|
+| Server0                     | 1.0.0.1/8              | 
+| MQTT Broker                 | 1.0.0.10/8             | 
+| MQTT                        | 1.0.0.5/8              |
+| Inventario de Herramientas  | 1.0.0.9/8              | 
+| Puesto de Trabajo 1         | 1.0.0.3/8              | 
+| Puesto de Trabajo 2         | 1.0.0.7/8              | 
+| Puesto de Trabajo 3         | 1.0.0.8/8              | 
 ---
 
 # 3. Configuración del protocolo MQTT

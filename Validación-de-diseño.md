@@ -9,4 +9,4 @@ Análogamente, se conectan como clientes los lectores RFID para cada estación d
 
 De esta forma, al momento de que una herramienta con una tarjeta RFID se encuentre cerca de algún lector de una estación de trabajo, ésta capturará la información de la herramienta y enviará una payload con la información del puesto de trabajo donde fue escaneada la tarjeta, el id de la tarjeta (y por tanto el de la herramienta) junto con el estado de la forma mostrada en la imagen.
 ![image](https://github.com/user-attachments/assets/9a1984e3-5f85-45e4-878b-d83be73a5184)
-
+.

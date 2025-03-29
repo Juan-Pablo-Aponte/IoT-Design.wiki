@@ -51,5 +51,5 @@ Los lectores RFID publican mensajes en el tópico `rfid/scan`, indicando los ide
 ### Ejemplo de mensajes MQTT
 ```json
 {"topic": "rfid/scan", "payload": "1001,2,WS1"}
-{"topic": "rfid/scan", "payload": "1002,2,WS1"}l
+{"topic": "rfid/scan", "payload": "1002,2,WS1"}
 {"topic": "rfid/scan", "payload": "1003,2,WS1"}
